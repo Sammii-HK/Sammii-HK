@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Why your coding agent rebuilt your Button](https://sammii.dev/blog/why-your-coding-agent-rebuilt-your-button/), 1 December 2026
+- [A planet reshaping itself](https://sammii.dev/blog/a-planet-reshaping-itself/), 1 December 2026
 - [Why they are still seeing the old version](https://sammii.dev/blog/caching/), 30 November 2026
 - [A little less certain](https://sammii.dev/blog/a-little-less-certain/), 27 November 2026
 - [The search box that stops keeping up](https://sammii.dev/blog/big-o/), 26 November 2026
-- [Your codebase already has a design system](https://sammii.dev/blog/your-codebase-already-has-a-design-system/), 26 November 2026
-- [A day on another world](https://sammii.dev/blog/a-day-on-another-world/), 25 November 2026
 
 <!-- BLOG-POST-LIST:END -->
 
