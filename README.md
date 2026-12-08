@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Flag hand-built components the way you flag token drift](https://sammii.dev/blog/flag-hand-built-components-the-way-you-flag-token-drift/), 8 December 2026
+- [One sky, many stories](https://sammii.dev/blog/one-sky-many-stories/), 8 December 2026
+- [A faster screen halves your deadline](https://sammii.dev/blog/frame-budget/), 7 December 2026
 - [Floating point, at the pixel](https://sammii.dev/blog/floating-point/), 4 December 2026
 - [Beneath the surface](https://sammii.dev/blog/beneath-the-surface/), 3 December 2026
-- [Possibilities, not outcomes](https://sammii.dev/blog/possibilities-not-outcomes/), 3 December 2026
-- [Why the loading label never shows](https://sammii.dev/blog/event-loop/), 2 December 2026
-- [Why your coding agent rebuilt your Button](https://sammii.dev/blog/why-your-coding-agent-rebuilt-your-button/), 1 December 2026
 
 <!-- BLOG-POST-LIST:END -->
 
