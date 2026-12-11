@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [What a byte of JavaScript costs](https://sammii.dev/blog/js-cost/), 11 December 2026
 - [One throw, twelve worlds](https://sammii.dev/blog/one-throw-twelve-worlds/), 10 December 2026
 - [What an MCP server scaffolder should decide for you](https://sammii.dev/blog/what-an-mcp-scaffolder-should-decide-for-you/), 10 December 2026
 - [Your commit is not gone](https://sammii.dev/blog/git-graph/), 9 December 2026
 - [Flag hand-built components the way you flag token drift](https://sammii.dev/blog/flag-hand-built-components-the-way-you-flag-token-drift/), 8 December 2026
-- [One sky, many stories](https://sammii.dev/blog/one-sky-many-stories/), 8 December 2026
 
 <!-- BLOG-POST-LIST:END -->
 
