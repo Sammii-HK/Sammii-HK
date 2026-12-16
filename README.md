@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Step outside the pattern](https://sammii.dev/blog/step-outside-the-pattern/), 16 December 2026
 - [One set of tokens for Figma, Storybook and code](https://sammii.dev/blog/one-set-of-tokens-for-figma-storybook-and-code/), 15 December 2026
 - [Most of a keypress is the screen](https://sammii.dev/blog/keypress/), 15 December 2026
 - [Patterns that grow](https://sammii.dev/blog/patterns-that-grow/), 14 December 2026
 - [What a byte of JavaScript costs](https://sammii.dev/blog/js-cost/), 11 December 2026
-- [One throw, twelve worlds](https://sammii.dev/blog/one-throw-twelve-worlds/), 10 December 2026
 
 <!-- BLOG-POST-LIST:END -->
 
