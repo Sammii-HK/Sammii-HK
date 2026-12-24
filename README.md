@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Orange on white, scored twice](https://sammii.dev/blog/contrast/), 24 December 2026
+- [One hook emptied every prerendered page](https://sammii.dev/blog/one-hook-emptied-every-prerendered-page/), 24 December 2026
 - [A million tokens is not much of a codebase](https://sammii.dev/blog/context-window/), 23 December 2026
 - [The sky unravelling](https://sammii.dev/blog/the-sky-unravelling/), 22 December 2026
 - [Fifty-five CSS properties, and the two safe to animate](https://sammii.dev/blog/repaint/), 21 December 2026
-- [The shape of a note](https://sammii.dev/blog/the-shape-of-a-note/), 18 December 2026
-- [Thirty years of CSS layout, one page seven ways](https://sammii.dev/blog/layout/), 17 December 2026
 
 <!-- BLOG-POST-LIST:END -->
 
