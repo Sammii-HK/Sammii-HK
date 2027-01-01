@@ -21,11 +21,11 @@ I build design systems, interaction craft and agentic tooling, and I ship whole 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [The triangle your screen lives in](https://sammii.dev/blog/gamuts/), 1 January 2027
 - [Obsidian&#39;s nearest neighbours: Lunary&#39;s grimoire, mapped by meaning](https://sammii.dev/blog/grimoire-map/), 31 December 2026
 - [The checked text must be the published text](https://sammii.dev/blog/the-checked-text-must-be-the-published-text/), 31 December 2026
 - [Six centuries of communication and type, and the student who wrote it](https://sammii.dev/blog/communication/), 30 December 2026
 - [Specificity is three columns, not a score](https://sammii.dev/blog/specificity/), 29 December 2026
-- [How long &quot;now&quot; takes](https://sammii.dev/blog/now/), 28 December 2026
 
 <!-- BLOG-POST-LIST:END -->
 
